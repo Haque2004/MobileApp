@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Contact Book App</string>
+    <string name="search_hint">Search contacts...</string>
+    <string name="no_contacts">No contacts found</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="name_hint">Name</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="email_hint">Email (Optional)</string>
+    <string name="add_new_contact">Add New Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="delete_msg">Are you sure you want to delete %s?</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="fill_required">Name and Phone are required</string>
+    <string name="contact_added">Contact added</string>
+    <string name="contact_deleted">Contact deleted</string>
+</resources>
